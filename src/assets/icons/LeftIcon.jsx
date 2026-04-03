@@ -1,0 +1,12 @@
+export const LeftIcon = (props) => (
+    <svg
+        xmlns="http://www.w3.org/2000/svg"
+        height="24px"
+        viewBox="0 -960 960 960"
+        width="40px"
+        fill="#000"
+        {...props}
+    >
+        <path d="M400-240 160-480l240.67-240.67L448-673.33l-160 160h512.67v66.66H288l159.33 159.34L400-240Z" />
+    </svg>
+)

@@ -1,0 +1,16 @@
+.products {
+
+    padding-bottom: 30px;
+
+    &__wrap {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+
+        @include media(375) {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+    }
+}

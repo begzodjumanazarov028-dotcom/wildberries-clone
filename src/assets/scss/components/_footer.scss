@@ -1,0 +1,29 @@
+.footer {
+    background-color: #d3d4dd3d;
+    padding: 40px 0;
+
+    &__wrap {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &__wrap-item {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    &__item-title {
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    &__item-link {
+        font-size: 14px;
+        color: #868695;
+
+        &:hover {
+            color: rgb(163, 77, 163);
+        }
+    }
+}

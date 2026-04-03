@@ -1,0 +1,103 @@
+.location {
+    padding: 24px 0;
+
+    &__title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    &__banner {
+        display: flex;
+        gap: 100px;
+        width: 100%;
+        height: 450px;
+        background: linear-gradient(135deg, #f78a4c, #d64ca6);
+        border-radius: 50px;
+        padding: 40px 60px;
+        font-size: 42px;
+        font-weight: 800;
+
+        @include media(1277) {
+            height: 530px;
+        }
+
+        @include media(1025) {
+            padding: 32px 40px;
+            border-radius: 20px;
+        }
+
+        @include media(765) {
+            padding: 20px 16px;
+            border-radius: 20px;
+            height: 420px;
+        }
+    }
+
+    &__left {
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+
+
+        @include media(765) {
+            gap: 20px;
+        }
+    }
+
+    &__right {
+        @include media(1090) {
+            display: none;
+        }
+    }
+
+    &__banner-title {
+        font-size: 42px;
+        max-width: 884px;
+        color: #fff;
+
+        @include media(1277) {
+            font-size: 32px;
+        }
+
+        @include media(765) {
+            font-size: 24px;
+        }
+    }
+
+    &__banner-info {
+        display: flex;
+        gap: 30px;
+
+        @include media(1277) {
+            flex-wrap: wrap;
+        }
+    }
+
+    &__info-item {
+        display: flex;
+        gap: 20px;
+    }
+
+    &__info-title {
+        font-size: 18px;
+        font-weight: 400;
+        color: #fff;
+        max-width: 280px;
+        text-align: left;
+    }
+
+    &__banner-button {
+        background: rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(15px);
+        padding: 16px 25px;
+        width: 244px;
+        font-size: 18px;
+        color: #fff;
+        font-weight: 600;
+        border-radius: 10px;
+
+        @include media(576) {
+            width: 100%;
+        }
+    }
+}

@@ -1,0 +1,114 @@
+.card {
+    width: calc(20% - 20px);
+    font-family: sans-serif;
+    cursor: pointer;
+
+    @include media(1024) {
+        width: calc(25% - 20px);
+    }
+
+    @include media(375) {
+        width: calc(50% - 2.5px);
+    }
+
+    &__image {
+        position: relative;
+        height: 300px;
+        border-radius: 16px;
+        overflow: hidden;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+
+        &:hover img {
+            filter: brightness(0.85);
+        }
+    }
+
+    &__favorite {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        border-radius: 50%;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+
+        &.active {
+            color: red;
+        }
+    }
+
+    &__discount {
+        position: absolute;
+        bottom: 33px;
+        left: 10px;
+        background: #ff3d3d;
+        color: white;
+        font-size: 12px;
+        padding: 3px 7px;
+        border-radius: 6px;
+        font-weight: 600;
+    }
+
+    &__info {
+        margin-top: 8px;
+    }
+
+    &__price {
+        display: flex;
+        gap: 6px;
+        align-items: center;
+    }
+
+    .price-new {
+        color: #ff3d3d;
+        font-weight: 700;
+        font-size: 16px;
+    }
+
+    .price-old {
+        font-size: 13px;
+        color: gray;
+        text-decoration: line-through;
+    }
+
+    &__badge {
+        position: absolute;
+        bottom: 10px;
+        left: 10px;
+        display: inline-block;
+        background: #7b2cff;
+        color: white;
+        font-size: 11px;
+        padding: 3px 6px;
+        border-radius: 6px;
+        margin-top: 4px;
+    }
+
+    &__title {
+        font-size: 13px;
+        margin-top: 4px;
+        color: #333;
+    }
+
+    &__delivery {
+        width: 100%;
+        margin-top: 8px;
+        background: #7b2cff;
+        border: none;
+        color: white;
+        padding: 8px;
+        border-radius: 10px;
+        font-size: 13px;
+        cursor: pointer;
+
+        &:hover {
+            background: #823bfe;
+        }
+    }
+}
